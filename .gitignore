@@ -31,3 +31,6 @@ coverage/
 
 # Vercel local metadata
 .vercel/
+
+# TypeScript incremental build info
+*.tsbuildinfo
