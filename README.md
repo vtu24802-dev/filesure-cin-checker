@@ -8,8 +8,8 @@ A clean, browser-based compliance utility for validating and decoding Indian **C
 
 ## Live Deployment & Repository
 
-- **Live URL:** _Pending public Vercel deployment (not yet deployed)_
-- **GitHub Repository:** _Pending public repository creation (`filesure-cin-checker`)_
+- **Live URL:** https://filesure-cin-checker-mu.vercel.app
+- **GitHub Repository:** https://github.com/vtu24802-dev/filesure-cin-checker
 
 ---
 
